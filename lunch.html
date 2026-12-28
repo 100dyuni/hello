@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이번 주 점심 메뉴 후보</title>
+  <style>
+    :root {
+      --fg: #1f2933;
+      --muted: #5f6b76;
+      --line: #d9dee3;
+      --head: #eef1f4;
+      --accent: #2b6cb0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                   "Malgun Gothic", "Noto Sans KR", sans-serif;
+      color: var(--fg);
+      background: #f7f9fb;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 28px 24px 24px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+    h1 {
+      font-size: 20px;
+      margin: 0 0 4px;
+    }
+    .period {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-size: 13px;
+      color: var(--muted);
+      padding-bottom: 10px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background: var(--head);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    tbody tr:nth-child(even) { background: #fbfcfd; }
+    tbody tr:hover { background: #eaf1f9; }
+    td:first-child {
+      font-weight: 600;
+      white-space: nowrap;
+      width: 1%;
+    }
+    .note {
+      margin: 18px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+    }
+    .note strong { color: var(--fg); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>이번 주 점심 메뉴 후보</h1>
+    <p class="period">2026년 12월 21일(월) ~ 12월 25일(금)</p>
+
+    <table>
+      <caption>점심 메뉴 후보 5개</caption>
+      <thead>
+        <tr>
+          <th scope="col">요일</th>
+          <th scope="col">메뉴</th>
+          <th scope="col">비고</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">월</th>
+          <td>김치볶음밥 + 계란후라이</td>
+          <td>가볍게 한 끼, 조리 간단</td>
+        </tr>
+        <tr>
+          <th scope="row">화</th>
+          <td>돈카츠 정식</td>
+          <td>든든한 메뉴, 예산 여유 있을 때</td>
+        </tr>
+        <tr>
+          <th scope="row">수</th>
+          <td>짜장면 + 군만두</td>
+          <td>배달 또는 매장 식사</td>
+        </tr>
+        <tr>
+          <th scope="row">목</th>
+          <td>카레라이스 + 미역국</td>
+          <td>집에서 만들기 쉬움</td>
+        </tr>
+        <tr>
+          <th scope="row">금</th>
+          <td>치킨 포케볼</td>
+          <td>샐러드 계열로 마무리</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="note"><strong>참고:</strong> 위 5개는 후보이며, 예산과 일정에 맞춰 바꾸셔도 됩니다.</p>
+  </main>
+</body>
+</html>
